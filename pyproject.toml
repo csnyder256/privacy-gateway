@@ -13,7 +13,7 @@ authors = [{ name = "Cade Snyder" }]
 keywords = ["pii", "privacy", "anonymization", "pseudonymization", "llm", "ai-agents"]
 dependencies = [
   "cryptography>=43.0",
-  "fastapi>=0.115",
+  "fastapi>=0.165.0",
   "httpx>=0.27",
   "pydantic>=2.8",
   "typer>=0.12",
